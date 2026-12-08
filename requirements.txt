@@ -1,0 +1,8 @@
+# Same MCP SDK and stack versions as Bambuddy's built-in MCP endpoint.
+mcp==2.3.0
+mcp-types==2.3.0
+httpx==0.28.1
+jsonschema==4.26.0
+starlette==1.7.0
+uvicorn==0.54.0
+anyio==4.15.1

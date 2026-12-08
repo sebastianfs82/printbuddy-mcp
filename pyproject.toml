@@ -1,0 +1,18 @@
+[project]
+name = "printbuddy-mcp"
+description = "MCP server sidecar for Printbuddy, ported from Bambuddy's built-in MCP endpoint"
+requires-python = ">=3.13"
+license = "AGPL-3.0-only"
+dynamic = ["version", "dependencies"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+extend-exclude = ["catalog"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
