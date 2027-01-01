@@ -1,6 +1,8 @@
 # Changelog
 
-## v0.2.0
+## v0.2.1
+
+Replaces v0.2.0, whose image was never published (lint failure in CI).
 
 - Tool catalog generated from Printbuddy v0.2.5.7: 484 route tools (v0.1.0: 475).
   No tool was removed or renamed.

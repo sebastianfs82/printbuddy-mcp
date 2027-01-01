@@ -76,7 +76,7 @@ assistant can do: a read-only key gives read-only tools.
 ```yaml
 services:
   printbuddy-mcp:
-    image: ghcr.io/sebastianfs82/printbuddy-mcp:0.2.0
+    image: ghcr.io/sebastianfs82/printbuddy-mcp:0.2.1
     restart: always
     environment:
       - PRINTBUDDY_URL=http://printbuddy:8000
