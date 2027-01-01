@@ -31,7 +31,7 @@ Hand-written summary tools are listed first:
 | `fleet_overview` | Printbuddy | The fleet by **fleet group**: state counts, what is printing, which printers need attention |
 | `project_overview` | Printbuddy | Projects with **job plan** progress (plates done, printing, queued, left, time and filament left). With `project_id`, the plan row by row |
 
-Then about 475 route tools for Printbuddy 0.2.5.6, named like Bambuddy's (`list_printers`,
+Then about 484 route tools for Printbuddy 0.2.5.7, named like Bambuddy's (`list_printers`,
 `get_printer_status`, `pause_print`, `add_to_queue`, …). Printbuddy's own routes are included too:
 `list_printer_fleet_groups`, `enqueue_plan`, `get_plan_summary`, `list_scheduled_dryings`, GyroidVault,
 the Open Filament Database, custom failure reports, and others.
@@ -76,7 +76,7 @@ assistant can do: a read-only key gives read-only tools.
 ```yaml
 services:
   printbuddy-mcp:
-    image: ghcr.io/sebastianfs82/printbuddy-mcp:0.1.0
+    image: ghcr.io/sebastianfs82/printbuddy-mcp:0.2.0
     restart: always
     environment:
       - PRINTBUDDY_URL=http://printbuddy:8000

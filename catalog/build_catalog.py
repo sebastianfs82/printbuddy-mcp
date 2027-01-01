@@ -94,6 +94,7 @@ OPEN_WORLD_SEGMENTS = frozenset(
         "cloud",
         "firmware",
         "gyroidvault",
+        "ha-selects",
         "ha-sensors",
         "location-ha-sensors",
         "makerworld",

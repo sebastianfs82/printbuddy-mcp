@@ -442,8 +442,8 @@ SUMMARY_TOOLS: tuple[SummaryTool, ...] = (
         name="printer_overview",
         title="Printer overview",
         description=(
-            "Every printer you may see, in one list: provider (Bambu Lab, Klipper, PrusaLink, OctoPrint, Elegoo), "
-            "fleet groups, connection, state, current job, progress, minutes left, layer, temperatures, errors, "
+            "Every printer you may see, in one list: provider (Bambu Lab, Klipper, PrusaLink, Prusa Connect, OctoPrint, "
+            "Elegoo), fleet groups, connection, state, current job, progress, minutes left, layer, temperatures, errors, "
             "plate-clear prompt and loaded filament or tools. Start here for any question about the printers."
         ),
         input_schema={
@@ -459,6 +459,7 @@ SUMMARY_TOOLS: tuple[SummaryTool, ...] = (
                         "fluidd",
                         "prusalink",
                         "prusaconnect",
+                        "prusaconnectlocal",
                         "octoprint",
                         "elegoo_sdcp",
                     ],

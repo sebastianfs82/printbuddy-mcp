@@ -7,7 +7,7 @@ ARG BUILDPLATFORM=linux/amd64
 # Bambuddy's built-in MCP endpoint does it (permissions, admin-only, file
 # responses, destructive or not). Bump this tag together with Printbuddy.
 # The catalog is the same on every platform, so this stage runs natively.
-FROM --platform=$BUILDPLATFORM docker.io/vmhomelabde/printbuddy:v0.2.5.6 AS catalog
+FROM --platform=$BUILDPLATFORM docker.io/vmhomelabde/printbuddy:v0.2.5.7 AS catalog
 
 WORKDIR /app
 COPY catalog/build_catalog.py /catalog/build_catalog.py

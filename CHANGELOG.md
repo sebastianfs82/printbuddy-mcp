@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.2.0
+
+- Tool catalog generated from Printbuddy v0.2.5.7: 484 route tools (v0.1.0: 475).
+  No tool was removed or renamed.
+- New tools:
+  - Home Assistant select entities: `list_ha_selects`, `get_ha_select`,
+    `list_bindable_select_entities`, `get_printer_select_states`,
+    `get_select_states_by_printers`, `choose_ha_select_option`.
+  - Prusa Connect Local: `get_prusa_connect_local_controls`,
+    `send_prusa_connect_local_command`.
+  - Print queue: `duplicate_item`.
+- `printer_overview` can filter by the new provider `prusaconnectlocal`.
+- `ha-selects` routes are marked `openWorldHint`, like `ha-sensors`.
+
 ## v0.1.0
 
 First release.
